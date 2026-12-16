@@ -76,10 +76,9 @@ const Privacy: NextPageWithLayout = () => (
                     <Text>
                         We save the team answer and any optional answers from
                         that step with your account email after you create an
-                        account and sign in. All Pioniergarage e.V. members have
-                        access to these answers in Supabase by default. Please
-                        avoid including other people’s personal data in your
-                        answers.
+                        account and sign in. Only the IT team of Pioniergarage
+                        e.V. has access to these answers. Please avoid including
+                        other people’s personal data in your answers.
                     </Text>
                     <Text>
                         If someone prepares a mentor or buddy invitation for
